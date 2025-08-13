@@ -1,0 +1,2 @@
+- this is just a simple html css practice
+- im took this disgn form spotify btw.
